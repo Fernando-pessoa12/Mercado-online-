@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Vendedor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Painel do Vendedor</h2>
+        <form id="formProduto">
+            <input type="text" placeholder="Nome do Produto" id="nomeProduto" required>
+            <input type="number" placeholder="Preço" id="precoProduto" required>
+            <select id="localSeguro">
+                <option value="">Escolha um local seguro</option>
+                <option value="Centro Comercial">Centro Comercial</option>
+                <option value="Praça Pública">Praça Pública</option>
+                <option value="Shopping">Shopping</option>
+            </select>
+            <input type="file" id="fotoProduto" accept="image/*" required>
+            <button type="submit">Publicar Produto</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
